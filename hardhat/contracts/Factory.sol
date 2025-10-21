@@ -8,7 +8,7 @@ contract Factory {
     address[] pools = [];
 
     function createPool(uint256 firstToken, uint256 secondToken) {
-
+        // TODO: create pool
         emit PoolCreated(firstToken, secondToken, msg.sender);
     }
 }
